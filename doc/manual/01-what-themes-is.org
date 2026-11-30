@@ -9,23 +9,23 @@ a palette you may know from other editors.
 The package has fifteen themes. Each is chosen by its name, which
 =M-x load-theme= and =(load-theme 'NAME)= take.
 
-| Name (for =load-theme=) | Palette                           |
-|-------------------------+-----------------------------------|
-| =catppuccin-mocha=      | Catppuccin Mocha, dark            |
-| =catppuccin-latte=      | Catppuccin Latte, light           |
-| =dracula=               | Dracula, dark                     |
-| =nord=                  | Nord, dark                        |
-| =one-dark=              | One Dark, dark                    |
-| =solarized-dark=        | Solarized, dark                   |
-| =solarized-light=       | Solarized, light                  |
-| =tokyo-night=           | Tokyo Night, dark                 |
-| =tokyo-night-light=     | Tokyo Night Light, light          |
-| =rose-pine=             | Rose Pine, dark                   |
-| =rose-pine-dawn=        | Rose Pine Dawn, light             |
-| =everforest-dark=       | Everforest, dark, medium contrast |
+| Name (for =load-theme=) | Palette                            |
+|-------------------------+------------------------------------|
+| =catppuccin-mocha=      | Catppuccin Mocha, dark             |
+| =catppuccin-latte=      | Catppuccin Latte, light            |
+| =dracula=               | Dracula, dark                      |
+| =nord=                  | Nord, dark                         |
+| =one-dark=              | One Dark, dark                     |
+| =solarized-dark=        | Solarized, dark                    |
+| =solarized-light=       | Solarized, light                   |
+| =tokyo-night=           | Tokyo Night, dark                  |
+| =tokyo-night-light=     | Tokyo Night Light, light           |
+| =rose-pine=             | Rose Pine, dark                    |
+| =rose-pine-dawn=        | Rose Pine Dawn, light              |
+| =everforest-dark=       | Everforest, dark, medium contrast  |
 | =everforest-light=      | Everforest, light, medium contrast |
-| =kanagawa-wave=         | Kanagawa Wave, dark               |
-| =iroaseta=              | Iroaseta, dark                    |
+| =kanagawa-wave=         | Kanagawa Wave, dark                |
+| =iroaseta=              | Iroaseta, dark                     |
 
 Dracula, Nord, One Dark and Iroaseta have no light version from their projects,
 so none is here. Catppuccin's Frappe and Macchiato, Rose Pine Moon, Kanagawa

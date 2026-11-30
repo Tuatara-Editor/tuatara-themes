@@ -31,16 +31,17 @@ They follow each project's own editor port:
 
 Each theme is checked for contrast by WCAG's formula. Text, links, the
 selection, the mode line and the search highlight read at 4.5:1 or more.
-Comments, line numbers, the syntax colours and the smaller marks read at 3:1 or
-more.
+Line numbers, the syntax colours and the smaller marks read at 3:1 or more, and
+so do comments, with seven exceptions.
 
 A colour that falls short in its project's palette is moved toward white or
 black, no further than it needs, so that it keeps its hue.
 
-Comments are the exception. Seven projects set them quiet on purpose: Solarized
+Seven themes, of five projects, keep their project's quiet comments: Solarized
 dark and light, Tokyo Night and Tokyo Night Light, Everforest Light, One Dark
 and Nord. Those stay as they are, only lifted to 2.5:1 where the project's own
-is lower. The package's test lists them by name.
+is lower. The package's test asks for 3:1 of every other theme's comments, and
+lists these seven by name.
 
 ** Two choices in Solarized
 

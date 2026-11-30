@@ -20,7 +20,7 @@ read from, and says how to pair a light and a dark theme.
 
 ## What it needs
 
-- Tuatara 0.90.28 or later.
+- Tuatara 0.90.51 or later.
 - No other program.
 
 ## Installing it, step by step
@@ -45,8 +45,10 @@ On a machine with internet:
 
 ```sh
 git clone https://github.com/Tuatara-Editor/tuatara-themes
-git -C tuatara-themes verify-tag "$(git -C tuatara-themes describe --tags --abbrev=0)"
+git -C tuatara-themes verify-commit HEAD
 ```
+
+The second command checks who signed the last commit.
 
 Copy the directory to the other machine, for instance to
 `~/tuatara-packages/tuatara-themes`, and name it in the init file:
@@ -62,10 +64,10 @@ internet".
 ## Credits
 
 The colours of each theme are those its project publishes, under the MIT
-license; the notices are in [NOTICE](NOTICE) and the repositories and commits
+licence; the notices are in [NOTICE](NOTICE) and the repositories and commits
 are in the manual. Iroaseta is by the author of this package.
 
-## License
+## Licence
 
 GPL-3.0-or-later; see `LICENSE` at the top of this repository. The colours are
 their projects', under the licences in `NOTICE`.

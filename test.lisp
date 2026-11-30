@@ -138,7 +138,7 @@ force, as a sorted list of names."
 
 (defparameter *text-pairs*
   '((text ground) (text-alt ground) (link ground) (text current-line) (text active-ground)
-    (text completion-ground) (text ground-dim) (text match-ground) (text error-ground) (text split-ground)
+    (text completion-ground) (text ground-dim) (text match-ground) (text error-ground)
     (text-alt active-ground) (selection-text selection) (selection-text selection-secondary)
     (mode-line-text mode-line-ground) (search-text search-ground) (highlight-text search-other-ground)
     (highlight-text error-ground))

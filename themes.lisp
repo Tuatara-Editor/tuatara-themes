@@ -1,15 +1,17 @@
 ;;;; themes.lisp --- Popular colour themes for Tuatara: Catppuccin, Dracula, Nord and others.
 ;;;; Copyright (C) 2026 Michael A Jones.  GPL-3.0-or-later; see LICENSE.
-;;;; Needs: Tuatara 0.90.28
+;;;; Needs: Tuatara 0.90.51
 ;;;;
 ;;;; A package, not part of the editor: loaded by (load-package "themes") in the
 ;;;; init file. Each theme is chosen by (load-theme 'NAME) or M-x load-theme;
-;;;; README.md lists the names and where each palette comes from.
+;;;; the manual (doc/manual/) lists the names and where each palette comes from.
 ;;;;
 ;;;; A theme here is its palette (:colours, as its project publishes it) and
 ;;;; the roles Tuatara's faces take from it (:roles). Faces are those of
 ;;;; ao-dark, so a theme covers everything that one does. This file holds no
-;;;; colour: they are in the files of the themes.
+;;;; palette: the colours are in the files of the themes, and the only two
+;;;; named here are white and black, the ends a colour is moved toward when
+;;;; it reads too faintly (FIT-CONTRAST).
 
 (defpackage #:themes
   (:use #:cl #:tuatara)
@@ -23,7 +25,8 @@
 (eval-when (:compile-toplevel :load-toplevel :execute)
 
   (defun relative-luminance (hex)
-    "How bright the colour HEX, a string \"#rrggbb\", looks, from 0 (black) to 1 (white), as WCAG defines it."
+    "How bright the colour HEX, a string \"#rrggbb\", looks, from 0 (black) to 1 (white), as the Web Content
+Accessibility Guidelines (WCAG) define it."
     (destructuring-bind (r g b)
         (mapcar (lambda (c)
                   (let ((s (/ c 255d0)))
@@ -48,8 +51,7 @@ only as far as its contrast with each of GROUNDS reaches TARGET; as it was when 
             finally (return far))))
 
   (defparameter *fitted-roles*
-    '((text 4.6 ground ground-dim current-line active-ground completion-ground match-ground error-ground
-       split-ground)
+    '((text 4.6 ground ground-dim current-line active-ground completion-ground match-ground error-ground)
       (text-alt 4.6 ground active-ground) (code 4.6 ground) (quote-text 4.6 ground) (link 4.6 ground)
       (selection-text 4.6 selection selection-secondary) (mode-line-text 4.6 mode-line-ground)
       (search-text 4.6 search-ground) (highlight-text 4.6 search-other-ground error-ground ground)
@@ -77,7 +79,7 @@ its 3, and a comment is only kept from falling below 2.5.")
       (completion-ground active-ground) (selection-text text) (highlight-text text) (search-text ground)
       (selection-secondary (mix ground magenta 0.25)) (search-other-ground (mix ground blue 0.3))
       (match-ground (mix ground magenta 0.2)) (error-ground (mix ground red 0.25))
-      (split-ground (mix ground blue 0.25)) (paren-ground active-ground)
+      (selection-other-ground selection-secondary) (paren-ground active-ground)
       (added-ground (mix ground added 0.2)) (removed-ground (mix ground removed 0.2))
       (yellow-subtle (mix ground yellow 0.15)) (blue-subtle (mix ground blue 0.15))
       (teal-subtle (mix ground green 0.15))
