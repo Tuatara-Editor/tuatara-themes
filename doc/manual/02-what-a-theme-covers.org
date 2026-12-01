@@ -25,7 +25,8 @@ They follow each project's own editor port:
 - Catppuccin and Rose Pine: the Neovim themes;
 - Dracula, Nord, One Dark, Solarized and Everforest: the Vim ones;
 - Tokyo Night: the VS Code theme;
-- Kanagawa: the Neovim theme.
+- Kanagawa: the Neovim theme;
+- Iroaseta: its Helix theme.
 
 ** The contrast
 
