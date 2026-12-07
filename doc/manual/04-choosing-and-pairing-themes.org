@@ -12,8 +12,8 @@ Tuatara's own manual describes them in the chapter on packages.
 ** Choosing a theme
 
 =M-x load-theme= lists every theme, with a description beside each, and applies
-the one you choose. Called from the init file as =(load-theme 'NAME)=, it
-applies the theme at every start.
+the one you choose. Called from the init file after the package line, as
+=(load-theme 'NAME)=, it applies the theme at every start.
 
 ** Pairing a light and a dark theme
 

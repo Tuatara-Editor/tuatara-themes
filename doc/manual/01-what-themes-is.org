@@ -46,14 +46,7 @@ package line in the init file:
 
 ** A light and a dark theme
 
-A pair of a light and a dark theme is what =toggle-light-dark-theme= switches
-between, and what the window follows when it follows the desktop's light or
-dark style:
-
-#+begin_src lisp
-(setf *dark-theme* 'tokyo-night
-      *light-theme* 'tokyo-night-light)
-#+end_src
-
-Your own =set-face= lines in the init file stay on top of any theme. Chapter 4
-lists the commands and settings.
+Chapter 4 says how to name a light and a dark theme as a pair, which
+=toggle-light-dark-theme= switches between and the window follows with the
+desktop's style. Your own =set-face= lines in the init file stay on top of any
+theme.
