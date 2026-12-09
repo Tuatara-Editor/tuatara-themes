@@ -1,6 +1,6 @@
 ;;;; themes.lisp --- Popular colour themes for Tuatara: Catppuccin, Dracula, Nord and others.
 ;;;; Copyright (C) 2026 Michael A Jones.  GPL-3.0-or-later; see LICENSE.
-;;;; Needs: Tuatara 0.90.51
+;;;; Needs: Tuatara 0.90.56
 ;;;;
 ;;;; A package, not part of the editor: loaded by (load-package "themes") in the
 ;;;; init file. Each theme is chosen by (load-theme 'NAME) or M-x load-theme;
@@ -24,25 +24,20 @@
 
 (eval-when (:compile-toplevel :load-toplevel :execute)
 
-  (defun relative-luminance (hex)
-    "How bright the colour HEX, a string \"#rrggbb\", looks, from 0 (black) to 1 (white), as the Web Content
-Accessibility Guidelines (WCAG) define it."
-    (destructuring-bind (r g b)
-        (mapcar (lambda (c)
-                  (let ((s (/ c 255d0)))
-                    (if (<= s 0.03928d0) (/ s 12.92d0) (expt (/ (+ s 0.055d0) 1.055d0) 2.4d0))))
-                (colour-components hex))
-      (+ (* 0.2126d0 r) (* 0.7152d0 g) (* 0.0722d0 b))))
+  (defun hex-luminance (hex)
+    "How bright the colour HEX, a string \"#rrggbb\", looks, from 0 (black) to 1 (white): Tuatara's
+RELATIVE-LUMINANCE of its components, as the Web Content Accessibility Guidelines (WCAG) define it."
+    (apply #'relative-luminance (mapcar (lambda (c) (/ c 255d0)) (colour-components hex))))
 
   (defun contrast-ratio (a b)
     "The WCAG contrast ratio, 1 to 21, between the colours A and B, both \"#rrggbb\"."
-    (let ((la (relative-luminance a)) (lb (relative-luminance b)))
+    (let ((la (hex-luminance a)) (lb (hex-luminance b)))
       (/ (+ (max la lb) 0.05d0) (+ (min la lb) 0.05d0))))
 
   (defun fit-contrast (colour grounds target)
     "COLOUR, moved toward white when it is lighter than the first of GROUNDS, toward black when it is darker,
 only as far as its contrast with each of GROUNDS reaches TARGET; as it was when it already does."
-    (let ((far (colour-hex (if (>= (relative-luminance colour) (relative-luminance (first grounds)))
+    (let ((far (colour-hex (if (>= (hex-luminance colour) (hex-luminance (first grounds)))
                                '(255 255 255)
                                '(0 0 0)))))
       (loop for step from 0 to 20

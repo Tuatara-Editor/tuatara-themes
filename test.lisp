@@ -108,6 +108,13 @@ force, as a sorted list of names."
            (is string= (symbol-name name) (symbol-name tuatara.display:*current-theme*)))
       (tuatara.display:apply-theme before))))
 
+(define-test (themes leave-core-functions-alone)
+  ;; loading the package redefines none of Tuatara's functions: core's RELATIVE-LUMINANCE still takes the three
+  ;; components, and the colour the other cursors are drawn in can still be worked out
+  (is = 0 (tuatara.display:relative-luminance 0 0 0))
+  (true (< (abs (- 1 (tuatara.display:relative-luminance 1 1 1))) 1e-6))
+  (finish (tuatara.display:readable-text-colour "#2d6f94")))
+
 (define-test (themes roles)
   ;; every role ao-dark sets is in the theme's own palette, as a colour #rrggbb
   (let ((wanted (role-names-in (theme-of 'ao-dark))))
