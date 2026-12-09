@@ -13,7 +13,7 @@
 <div class="site">
 <nav class="toc" id="contents" aria-label="Contents">
 <strong>themes Manual</strong>
-<small>for Tuatara 0.90.28 and later</small>
+<small>for Tuatara 0.90.56 and later</small>
 <p class="tools"><a href="index.html">By chapter</a>
 <button type="button" class="theme" hidden>Dark</button></p>
 <input type="search" placeholder="Search the manual" aria-label="Search the manual">
@@ -22,7 +22,7 @@
 <main>
 <article>
 <h1>themes Manual</h1>
-<p class="lead">for Tuatara 0.90.28 and later, every chapter on one page</p>
+<p class="lead">for Tuatara 0.90.56 and later, every chapter on one page</p>
 <p>This manual is written with modal editing on, first and foremost. Where a command also has a key that works with modal editing off, it is given as well, as the non-modal key.</p>
 <section class="chapter" id="01-what-themes-is">
 <h1 id="01-what-themes-is--what-themes-is">What themes is</h1>
@@ -63,14 +63,10 @@ package line in the init file:</p>
 (load-theme 'catppuccin-mocha)
 </code></pre>
 <h2 id="01-what-themes-is--a-light-and-a-dark-theme"><span class="num">1.2</span> A light and a dark theme</h2>
-<p>A pair of a light and a dark theme is what <code>toggle-light-dark-theme</code> switches
-between, and what the window follows when it follows the desktop's light or
-dark style:</p>
-<pre class="ex"><code class="language-lisp">(setf *dark-theme* 'tokyo-night
-      *light-theme* 'tokyo-night-light)
-</code></pre>
-<p>Your own <code>set-face</code> lines in the init file stay on top of any theme. Chapter 4
-lists the commands and settings.</p>
+<p>Chapter 4 says how to name a light and a dark theme as a pair, which
+<code>toggle-light-dark-theme</code> switches between and the window follows with the
+desktop's style. Your own <code>set-face</code> lines in the init file stay on top of any
+theme.</p>
 </section>
 <section class="chapter" id="02-what-a-theme-covers">
 <h1 id="02-what-a-theme-covers--what-a-theme-covers">What a theme covers</h1>
@@ -91,19 +87,21 @@ an added line, are mixed from the theme's own colours.</p>
 <li>Catppuccin and Rose Pine: the Neovim themes;</li>
 <li>Dracula, Nord, One Dark, Solarized and Everforest: the Vim ones;</li>
 <li>Tokyo Night: the VS Code theme;</li>
-<li>Kanagawa: the Neovim theme.</li>
+<li>Kanagawa: the Neovim theme;</li>
+<li>Iroaseta: its Helix theme.</li>
 </ul>
 <h2 id="02-what-a-theme-covers--the-contrast"><span class="num">2.3</span> The contrast</h2>
 <p>Each theme is checked for contrast by WCAG's formula. Text, links, the
 selection, the mode line and the search highlight read at 4.5:1 or more.
-Comments, line numbers, the syntax colours and the smaller marks read at 3:1 or
-more.</p>
+Line numbers, the syntax colours and the smaller marks read at 3:1 or more, and
+so do comments, with seven exceptions.</p>
 <p>A colour that falls short in its project's palette is moved toward white or
 black, no further than it needs, so that it keeps its hue.</p>
-<p>Comments are the exception. Seven projects set them quiet on purpose: Solarized
+<p>Seven themes, of five projects, keep their project's quiet comments: Solarized
 dark and light, Tokyo Night and Tokyo Night Light, Everforest Light, One Dark
 and Nord. Those stay as they are, only lifted to 2.5:1 where the project's own
-is lower. The package's test lists them by name.</p>
+is lower. The package's test asks for 3:1 of every other theme's comments, and
+lists these seven by name.</p>
 <h2 id="02-what-a-theme-covers--two-choices-in-solarized"><span class="num">2.4</span> Two choices in Solarized</h2>
 <p>Solarized uses its original green (<code>#859900</code>), as the palette table in its
 repository gives it, not the brighter one the Vim port tries. Solarized's text
@@ -117,10 +115,9 @@ faces exist and how a theme draws them, use <code>M-x list-faces</code>.</p>
 <h1 id="03-where-the-palettes-come-from--where-the-palettes-come-from">Where the palettes come from</h1>
 <p class="lead">The repository and commit each palette was read from, and the licences.</p>
 <p>Each palette is read from the project's own repository at the commit named in
-the table. Every project licenses it under the MIT license, and the notices are
+the table. Every project publishes it under the MIT licence, and the notices are
 in the <code>NOTICE</code> file at the top of the package's repository. Iroaseta is by the
-author of this package, who made it for Helix. It is under this package's
-licence here.</p>
+author of this package. It is under this package's licence here.</p>
 <div class="tablewrap"><table>
 <thead>
 <tr><th>Theme</th><th>Repository</th><th>Commit</th><th>Licence</th></tr>
@@ -151,8 +148,8 @@ own. These belong to Tuatara and work with every theme, these included.
 Tuatara's own manual describes them in the chapter on packages.</p>
 <h2 id="04-choosing-and-pairing-themes--choosing-a-theme"><span class="num">4.1</span> Choosing a theme</h2>
 <p><code>M-x load-theme</code> lists every theme, with a description beside each, and applies
-the one you choose. Called from the init file as <code>(load-theme 'NAME)</code>, it
-applies the theme at every start.</p>
+the one you choose. Called from the init file after the package line, as
+<code>(load-theme 'NAME)</code>, it applies the theme at every start.</p>
 <h2 id="04-choosing-and-pairing-themes--pairing-a-light-and-a-dark-theme"><span class="num">4.2</span> Pairing a light and a dark theme</h2>
 <p><code>M-x toggle-light-dark-theme</code> switches between a light and a dark theme. The
 settings name the pair. If the window follows the desktop's light or dark

@@ -13,7 +13,7 @@
 <div class="site">
 <nav class="toc" id="contents" aria-label="Contents">
 <strong>themes Manual</strong>
-<small>for Tuatara 0.90.28 and later</small>
+<small>for Tuatara 0.90.56 and later</small>
 <p class="tools"><a href="all.html">All on one page</a>
 <button type="button" class="theme" hidden>Dark</button></p>
 <input type="search" placeholder="Search the manual" aria-label="Search the manual">
@@ -29,8 +29,8 @@ own. These belong to Tuatara and work with every theme, these included.
 Tuatara's own manual describes them in the chapter on packages.</p>
 <h2 id="choosing-a-theme"><span class="num">4.1</span> Choosing a theme</h2>
 <p><code>M-x load-theme</code> lists every theme, with a description beside each, and applies
-the one you choose. Called from the init file as <code>(load-theme 'NAME)</code>, it
-applies the theme at every start.</p>
+the one you choose. Called from the init file after the package line, as
+<code>(load-theme 'NAME)</code>, it applies the theme at every start.</p>
 <h2 id="pairing-a-light-and-a-dark-theme"><span class="num">4.2</span> Pairing a light and a dark theme</h2>
 <p><code>M-x toggle-light-dark-theme</code> switches between a light and a dark theme. The
 settings name the pair. If the window follows the desktop's light or dark

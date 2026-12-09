@@ -13,7 +13,7 @@
 <div class="site">
 <nav class="toc" id="contents" aria-label="Contents">
 <strong>themes Manual</strong>
-<small>for Tuatara 0.90.28 and later</small>
+<small>for Tuatara 0.90.56 and later</small>
 <p class="tools"><a href="all.html">All on one page</a>
 <button type="button" class="theme" hidden>Dark</button></p>
 <input type="search" placeholder="Search the manual" aria-label="Search the manual">
@@ -40,19 +40,21 @@ an added line, are mixed from the theme's own colours.</p>
 <li>Catppuccin and Rose Pine: the Neovim themes;</li>
 <li>Dracula, Nord, One Dark, Solarized and Everforest: the Vim ones;</li>
 <li>Tokyo Night: the VS Code theme;</li>
-<li>Kanagawa: the Neovim theme.</li>
+<li>Kanagawa: the Neovim theme;</li>
+<li>Iroaseta: its Helix theme.</li>
 </ul>
 <h2 id="the-contrast"><span class="num">2.3</span> The contrast</h2>
 <p>Each theme is checked for contrast by WCAG's formula. Text, links, the
 selection, the mode line and the search highlight read at 4.5:1 or more.
-Comments, line numbers, the syntax colours and the smaller marks read at 3:1 or
-more.</p>
+Line numbers, the syntax colours and the smaller marks read at 3:1 or more, and
+so do comments, with seven exceptions.</p>
 <p>A colour that falls short in its project's palette is moved toward white or
 black, no further than it needs, so that it keeps its hue.</p>
-<p>Comments are the exception. Seven projects set them quiet on purpose: Solarized
+<p>Seven themes, of five projects, keep their project's quiet comments: Solarized
 dark and light, Tokyo Night and Tokyo Night Light, Everforest Light, One Dark
 and Nord. Those stay as they are, only lifted to 2.5:1 where the project's own
-is lower. The package's test lists them by name.</p>
+is lower. The package's test asks for 3:1 of every other theme's comments, and
+lists these seven by name.</p>
 <h2 id="two-choices-in-solarized"><span class="num">2.4</span> Two choices in Solarized</h2>
 <p>Solarized uses its original green (<code>#859900</code>), as the palette table in its
 repository gives it, not the brighter one the Vim port tries. Solarized's text

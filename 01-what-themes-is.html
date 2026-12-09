@@ -13,7 +13,7 @@
 <div class="site">
 <nav class="toc" id="contents" aria-label="Contents">
 <strong>themes Manual</strong>
-<small>for Tuatara 0.90.28 and later</small>
+<small>for Tuatara 0.90.56 and later</small>
 <p class="tools"><a href="all.html">All on one page</a>
 <button type="button" class="theme" hidden>Dark</button></p>
 <input type="search" placeholder="Search the manual" aria-label="Search the manual">
@@ -60,14 +60,10 @@ package line in the init file:</p>
 (load-theme 'catppuccin-mocha)
 </code></pre>
 <h2 id="a-light-and-a-dark-theme"><span class="num">1.2</span> A light and a dark theme</h2>
-<p>A pair of a light and a dark theme is what <code>toggle-light-dark-theme</code> switches
-between, and what the window follows when it follows the desktop's light or
-dark style:</p>
-<pre class="ex"><code class="language-lisp">(setf *dark-theme* 'tokyo-night
-      *light-theme* 'tokyo-night-light)
-</code></pre>
-<p>Your own <code>set-face</code> lines in the init file stay on top of any theme. Chapter 4
-lists the commands and settings.</p>
+<p>Chapter 4 says how to name a light and a dark theme as a pair, which
+<code>toggle-light-dark-theme</code> switches between and the window follows with the
+desktop's style. Your own <code>set-face</code> lines in the init file stay on top of any
+theme.</p>
 <div class="node end"><span>Next: <a href="02-what-a-theme-covers.html">What a theme covers</a></span><span>Up: <a href="index.html">Contents</a></span></div>
 </article>
 </main>
