@@ -115,6 +115,12 @@ force, as a sorted list of names."
   (true (< (abs (- 1 (tuatara.display:relative-luminance 1 1 1))) 1e-6))
   (finish (tuatara.display:readable-text-colour "#2d6f94")))
 
+(define-test (themes defines-no-core-names)
+  ;; CONTRAST-RATIO is Tuatara's: the package uses it and defines none of its own
+  (is eq (find-package "TUATARA.DISPLAY") (symbol-package (find-symbol "CONTRAST-RATIO" "THEMES")))
+  (is eq (find-package "TUATARA.DISPLAY") (symbol-package (find-symbol "RELATIVE-LUMINANCE" "THEMES")))
+  (true (< (abs (- 21 (tuatara.display:contrast-ratio "#000000" "#ffffff"))) 1e-4)))
+
 (define-test (themes roles)
   ;; every role ao-dark sets is in the theme's own palette, as a colour #rrggbb
   (let ((wanted (role-names-in (theme-of 'ao-dark))))

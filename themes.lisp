@@ -1,6 +1,6 @@
 ;;;; themes.lisp --- Popular colour themes for Tuatara: Catppuccin, Dracula, Nord and others.
 ;;;; Copyright (C) 2026 Michael A Jones.  GPL-3.0-or-later; see LICENSE.
-;;;; Needs: Tuatara 0.90.56
+;;;; Needs: Tuatara 0.90.60
 ;;;;
 ;;;; A package, not part of the editor: loaded by (load-package "themes") in the
 ;;;; init file. Each theme is chosen by (load-theme 'NAME) or M-x load-theme;
@@ -28,11 +28,6 @@
     "How bright the colour HEX, a string \"#rrggbb\", looks, from 0 (black) to 1 (white): Tuatara's
 RELATIVE-LUMINANCE of its components, as the Web Content Accessibility Guidelines (WCAG) define it."
     (apply #'relative-luminance (mapcar (lambda (c) (/ c 255d0)) (colour-components hex))))
-
-  (defun contrast-ratio (a b)
-    "The WCAG contrast ratio, 1 to 21, between the colours A and B, both \"#rrggbb\"."
-    (let ((la (hex-luminance a)) (lb (hex-luminance b)))
-      (/ (+ (max la lb) 0.05d0) (+ (min la lb) 0.05d0))))
 
   (defun fit-contrast (colour grounds target)
     "COLOUR, moved toward white when it is lighter than the first of GROUNDS, toward black when it is darker,

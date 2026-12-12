@@ -20,7 +20,7 @@ read from, and says how to pair a light and a dark theme.
 
 ## What it needs
 
-- Tuatara 0.90.56 or later.
+- Tuatara 0.90.60 or later.
 - No other program.
 
 ## Installing it, step by step
