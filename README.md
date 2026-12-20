@@ -3,10 +3,11 @@
 Read the manual:
 [tuatara-editor.github.io/tuatara-themes](https://tuatara-editor.github.io/tuatara-themes/).
 
-Popular colour themes for Tuatara, each a dark or light version of a palette
-you may know from other editors: Catppuccin, Dracula, Nord, One Dark,
-Solarized, Tokyo Night, Rose Pine, Everforest, Kanagawa and Iroaseta, fifteen
-themes in all. One of the Tuatara project's packages, not part of the editor.
+Popular colour themes for Tuatara, each a dark or light version of a palette you
+may know from other editors: Catppuccin, Dracula, Nord, One Dark, Solarized,
+Tokyo Night, Rose Pine, Everforest, Kanagawa, Ayu and Iroaseta, and the start
+screens of the Commodore 64 and 128: twenty themes in all. One of the Tuatara
+project's packages, not part of the editor.
 
 Every theme colours the same faces as Tuatara's own `ao-dark`, and is checked
 for contrast. The manual lists the theme names, says what a theme covers and
@@ -65,7 +66,9 @@ internet".
 
 The colours of each theme are those its project publishes, under the MIT
 licence; the notices are in [NOTICE](NOTICE) and the repositories and commits
-are in the manual. Iroaseta is by the author of this package.
+are in the manual. Iroaseta is by the author of this package. The Commodore
+colours are worked out for this package from the signal of the video chip, as
+Philip "Pepto" Timmermann measured it.
 
 ## Licence
 

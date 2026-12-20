@@ -17,12 +17,12 @@ outside the theme definitions.")
 (defparameter *theme-names*
   '(catppuccin-mocha catppuccin-latte dracula nord one-dark solarized-dark solarized-light
     tokyo-night tokyo-night-light rose-pine rose-pine-dawn everforest-dark everforest-light kanagawa-wave
-    iroaseta)
+    ayu-dark ayu-mirage ayu-light commodore-64 commodore-128 iroaseta)
   "Every theme the package defines, as the manual lists them.")
 
 (defparameter *theme-files*
   '("catppuccin" "dracula" "nord" "one-dark" "solarized" "tokyo-night" "rose-pine" "everforest" "kanagawa"
-    "iroaseta")
+    "ayu" "commodore" "iroaseta")
   "The package's files that hold theme definitions, the only ones that may write colours.")
 
 (defparameter *low-comments*
@@ -31,6 +31,7 @@ outside the theme definitions.")
     (tokyo-night 2.5 "Tokyo Night's own comment colour is quiet")
     (tokyo-night-light 2.5 "Tokyo Night Light's own comment colour is quiet")
     (everforest-light 2.5 "Everforest Light's own grey1 comment colour is quiet")
+    (ayu-light 2.5 "Ayu Light's own comment grey is quiet, nudged to 2.5:1")
     (one-dark 2.5 "One Dark's own comment grey is quiet, nudged to 2.5:1")
     (nord 2.5 "Nord's own brightened comment colour is quiet, nudged to 2.5:1"))
   "Themes whose comment colour is below 3:1 against the ground, each with the least ratio allowed and why.

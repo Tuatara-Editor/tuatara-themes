@@ -4,9 +4,9 @@
 * What themes is
 
 A package of popular colour themes for Tuatara, each a dark or light version of
-a palette you may know from other editors.
+a palette you may know from other editors, or from an old computer.
 
-The package has fifteen themes. Each is chosen by its name, which
+The package has twenty themes. Each is chosen by its name, which
 =M-x load-theme= and =(load-theme 'NAME)= take.
 
 | Name (for =load-theme=) | Palette                            |
@@ -25,6 +25,11 @@ The package has fifteen themes. Each is chosen by its name, which
 | =everforest-dark=       | Everforest, dark, medium contrast  |
 | =everforest-light=      | Everforest, light, medium contrast |
 | =kanagawa-wave=         | Kanagawa Wave, dark                |
+| =ayu-dark=              | Ayu Dark, dark                     |
+| =ayu-mirage=            | Ayu Mirage, dark                   |
+| =ayu-light=             | Ayu Light, light                   |
+| =commodore-64=          | Commodore 64 start screen, dark    |
+| =commodore-128=         | Commodore 128 start screen, dark   |
 | =iroaseta=              | Iroaseta, dark                     |
 
 Dracula, Nord, One Dark and Iroaseta have no light version from their projects,

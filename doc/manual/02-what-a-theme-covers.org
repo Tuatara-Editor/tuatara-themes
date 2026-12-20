@@ -24,24 +24,27 @@ They follow each project's own editor port:
 
 - Catppuccin, Rose Pine and Kanagawa: the Neovim themes;
 - Dracula, Nord, One Dark, Solarized and Everforest: the Vim ones;
-- Tokyo Night: the VS Code theme;
+- Tokyo Night and Ayu: the VS Code themes;
 - Iroaseta: its Helix theme.
+
+The machines of the two Commodore themes had no syntax colours, so those are
+this package's own choice from the sixteen colours.
 
 ** The contrast
 
 Each theme is checked for contrast by WCAG's formula. Text, links, the
 selection, the mode line and the search highlight read at 4.5:1 or more.
 Line numbers, the syntax colours and the smaller marks read at 3:1 or more, and
-so do comments, with seven exceptions.
+so do comments, with eight exceptions.
 
 A colour that falls short in its project's palette is moved toward white or
 black, no further than it needs, so that it keeps its hue.
 
-Seven themes, of five projects, keep their project's quiet comments: Solarized
-dark and light, Tokyo Night and Tokyo Night Light, Everforest Light, One Dark
-and Nord. Those stay as they are, only lifted to 2.5:1 where the project's own
-is lower. The package's test asks for 3:1 of every other theme's comments, and
-lists these seven by name.
+Eight themes, of six projects, keep their project's quiet comments: Solarized
+dark and light, Tokyo Night and Tokyo Night Light, Everforest Light, Ayu Light,
+One Dark and Nord. Those stay as they are, only lifted to 2.5:1 where the
+project's own is lower. The package's test asks for 3:1 of every other theme's
+comments, and lists these eight by name.
 
 ** Two choices in Solarized
 
@@ -49,6 +52,14 @@ Solarized uses its original green (=#859900=), as the palette table in its
 repository gives it, not the brighter one the Vim port tries. Solarized's text
 is its emphasised colour (=base1= on dark, =base01= on light), since its body
 colour reads at only 4.1:1.
+
+** The Commodore themes
+
+=commodore-64= is light blue on blue and =commodore-128= light green on dark
+grey, as the machines start, the latter in 40 columns. The mode line is in the
+colour of the screen's border, and selections are in reverse video. The
+Commodore 64's light blue reads at only 2.2:1 on its blue, so text is a paler
+shade of it.
 
 ** Your own changes
 

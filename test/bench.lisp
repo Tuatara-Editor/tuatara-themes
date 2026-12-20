@@ -24,7 +24,7 @@
 (defparameter *themes-bench-names*
   '(catppuccin-mocha catppuccin-latte dracula nord one-dark solarized-dark solarized-light
     tokyo-night tokyo-night-light rose-pine rose-pine-dawn everforest-dark everforest-light kanagawa-wave
-    iroaseta)
+    ayu-dark ayu-mirage ayu-light commodore-64 commodore-128 iroaseta)
   "The themes the package defines.")
 
 (defparameter *themes-bench-compared* '(ao-dark catppuccin-mocha solarized-light)
