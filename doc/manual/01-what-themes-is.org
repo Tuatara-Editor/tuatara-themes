@@ -6,7 +6,7 @@
 A package of popular colour themes for Tuatara, each a dark or light version of
 a palette you may know from other editors, or from an old computer.
 
-The package has twenty themes. Each is chosen by its name, which
+The package has twenty-seven themes. Each is chosen by its name, which
 =M-x load-theme= and =(load-theme 'NAME)= take.
 
 | Name (for =load-theme=) | Palette                            |
@@ -30,6 +30,13 @@ The package has twenty themes. Each is chosen by its name, which
 | =ayu-light=             | Ayu Light, light                   |
 | =commodore-64=          | Commodore 64 start screen, dark    |
 | =commodore-128=         | Commodore 128 start screen, dark   |
+| =amiga-500=             | Amiga Workbench 1.3, dark          |
+| =amiga-1200=            | Amiga Workbench 3, light           |
+| =atari-st=              | Atari ST desktop, light            |
+| =zx-spectrum=           | ZX Spectrum start screen, light    |
+| =ibm-3270=              | IBM 3279 display, dark             |
+| =dec-vt52=              | DEC VT52 terminal, dark            |
+| =risc-os=               | RISC OS desktop, light             |
 | =iroaseta=              | Iroaseta, dark                     |
 
 Dracula, Nord, One Dark and Iroaseta have no light version from their projects,

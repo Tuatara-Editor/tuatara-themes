@@ -9,8 +9,8 @@ Each palette is read from the project's own repository at the commit named in
 the table. Every project in it publishes its palette under the MIT licence, and
 the notices are in the =NOTICE= file at the top of the package's repository.
 Iroaseta is by the author of this package. It is under this package's licence
-here. The Commodore colours come from no repository and have a section of their
-own below.
+here. The colours of the old computers and terminals come from no repository
+and have sections of their own below.
 
 | Theme       | Repository | Commit | Licence |
 |-------------+------------+--------+---------|
@@ -47,6 +47,38 @@ hue angles are those Philip "Pepto" Timmermann measured and describes in
   each rounded and kept between 0 and 255.
 
 Other programs show somewhat different shades, as television sets did.
+
+** The colours of the other old machines
+
+These machines set their colours as levels of red, green and blue, or by
+turning each gun of the tube on or off, so the colours here are those levels
+written out. They are under this package's licence. Where a machine has fewer
+colours than a theme needs, the others are this package's own, and are said to
+be below.
+
+- Amiga: the colour registers take four bits for each of red, green and blue, so
+  a level of n is n times 17. Workbench 1.3 starts with blue =05A=, white =FFF=,
+  black =002= and orange =F80=; Workbench 3 with grey =AAA=, black =000=, white
+  =FFF= and blue =68B=. The other colours of =amiga-500= and =amiga-1200= are
+  this package's own, in the same steps.
+- Atari ST: the colour registers take three bits for each, so a level of n is n
+  times 255/7, rounded. The desktop's sixteen colours at start are white =777=,
+  red =700=, green =070=, yellow =770=, blue =007=, magenta =707=, cyan =077=,
+  light grey =555=, dark grey =333=, the light red, green, yellow, blue, magenta
+  and cyan =733=, =373=, =773=, =337=, =737= and =377=, and black =000=.
+- ZX Spectrum: each of its eight colours is a set of guns on, at a normal level
+  or, with BRIGHT, full on. Machines and emulators differ on the normal level;
+  this package takes =D7= of =FF=, as many emulators do.
+- IBM 3270: the 3270 data stream names seven colours, blue, red, pink, green,
+  turquoise, yellow and white, which the 3279 display drew with one or more of
+  its guns full on. They are those guns written out.
+- DEC VT52: one colour, the white of its phosphor. The shade, a bluish white
+  =#e4ecff=, is this package's choice, and the dimmer shades are it mixed with
+  black.
+- RISC OS: the desktop's sixteen standard colours are white, six greys from
+  =#dddddd= to =#333333= in even steps, black, dark blue =#004499=, yellow
+  =#eeee00=, green =#00cc00=, red =#dd0000=, cream =#eeeebb=, dark green
+  =#558800=, orange =#ffbb00= and light blue =#00bbff=.
 
 ** Not included
 

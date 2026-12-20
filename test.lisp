@@ -17,12 +17,14 @@ outside the theme definitions.")
 (defparameter *theme-names*
   '(catppuccin-mocha catppuccin-latte dracula nord one-dark solarized-dark solarized-light
     tokyo-night tokyo-night-light rose-pine rose-pine-dawn everforest-dark everforest-light kanagawa-wave
-    ayu-dark ayu-mirage ayu-light commodore-64 commodore-128 iroaseta)
+    ayu-dark ayu-mirage ayu-light commodore-64 commodore-128 amiga-500 amiga-1200 atari-st zx-spectrum
+    ibm-3270 dec-vt52 risc-os iroaseta)
   "Every theme the package defines, as the manual lists them.")
 
 (defparameter *theme-files*
   '("catppuccin" "dracula" "nord" "one-dark" "solarized" "tokyo-night" "rose-pine" "everforest" "kanagawa"
-    "ayu" "commodore" "iroaseta")
+    "ayu" "commodore" "amiga" "atari" "sinclair" "ibm" "dec"
+    "acorn" "iroaseta")
   "The package's files that hold theme definitions, the only ones that may write colours.")
 
 (defparameter *low-comments*
