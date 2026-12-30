@@ -25,7 +25,8 @@
   '(catppuccin-mocha catppuccin-latte dracula nord one-dark solarized-dark solarized-light
     tokyo-night tokyo-night-light rose-pine rose-pine-dawn everforest-dark everforest-light kanagawa-wave
     ayu-dark ayu-mirage ayu-light commodore-64 commodore-128 amiga-500 amiga-1200 atari-st zx-spectrum
-    ibm-3270 dec-vt52 risc-os iroaseta)
+    ibm-3270 dec-vt52 risc-os iroaseta mgem-green-dark mgem-green-light mgem-clay-dark mgem-clay-light
+    mgem-mono-dark mgem-mono-light mgem-night-dark mgem-night-light)
   "The themes the package defines.")
 
 (defparameter *themes-bench-compared* '(ao-dark catppuccin-mocha solarized-light)

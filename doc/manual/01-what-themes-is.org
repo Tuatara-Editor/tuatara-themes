@@ -4,9 +4,9 @@
 * What themes is
 
 A package of popular colour themes for Tuatara, each a dark or light version of
-a palette you may know from other editors, or from an old computer.
+a palette you may know from other editors, or from an old computer or a desktop.
 
-The package has twenty-seven themes. Each is chosen by its name, which
+The package has thirty-five themes. Each is chosen by its name, which
 =M-x load-theme= and =(load-theme 'NAME)= take.
 
 | Name (for =load-theme=) | Palette                            |
@@ -38,6 +38,14 @@ The package has twenty-seven themes. Each is chosen by its name, which
 | =dec-vt52=              | DEC VT52 terminal, dark            |
 | =risc-os=               | RISC OS desktop, light             |
 | =iroaseta=              | Iroaseta, dark                     |
+| =mgem-green-dark=       | mgem green, dark                   |
+| =mgem-green-light=      | mgem green, light                  |
+| =mgem-clay-dark=        | mgem clay, dark                    |
+| =mgem-clay-light=       | mgem clay, light                   |
+| =mgem-mono-dark=        | mgem mono, dark                    |
+| =mgem-mono-light=       | mgem mono, light                   |
+| =mgem-night-dark=       | mgem night, dark                   |
+| =mgem-night-light=      | mgem night, light                  |
 
 Dracula, Nord, One Dark and Iroaseta have no light version from their projects,
 so none is here. Catppuccin's Frappe and Macchiato, Rose Pine Moon, Kanagawa

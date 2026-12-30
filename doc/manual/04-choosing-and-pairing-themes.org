@@ -26,3 +26,6 @@ style, these are the two it switches between: =*light-theme*= and
 (setf *dark-theme* 'tokyo-night
       *light-theme* 'tokyo-night-light)
 #+end_src
+
+The mgem themes come in such pairs: =mgem-green-dark= and =mgem-green-light=, and
+the same for clay, mono and night.

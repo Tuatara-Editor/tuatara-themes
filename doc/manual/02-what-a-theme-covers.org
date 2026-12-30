@@ -25,7 +25,8 @@ They follow each project's own editor port:
 - Catppuccin, Rose Pine and Kanagawa: the Neovim themes;
 - Dracula, Nord, One Dark, Solarized and Everforest: the Vim ones;
 - Tokyo Night and Ayu: the VS Code themes;
-- Iroaseta: its Helix theme.
+- Iroaseta: its Helix theme;
+- the mgem themes: Tuatara's own =ao-dark= and =ao-light=.
 
 The computers and terminals of the retro themes had no syntax colours, so those
 are this package's own choice from each machine's colours.
@@ -84,6 +85,24 @@ read text in, and uses the machine's own colours for the rest.
 
 Pure blue and some greens and yellows read too faintly on these grounds, so
 they are moved toward white or black as the other palettes' colours are.
+
+** The mgem themes
+
+These go with the four colour schemes of the mgem desktop: green, clay, mono and
+night. Each is Tuatara's own =ao-light= or =ao-dark= with its blue taken out of
+the interface and the desktop's colour put in. The background is the one the Ao
+theme has.
+
+- The mode line is in the desktop's own colour, and the current line, the
+  completions and the other matches of a search are tints of it.
+- Headings, prompts and the names of groups in lists are in shades of it dark or
+  light enough to read.
+- The cursor and the number of the current line are in the colour of the border
+  the desktop draws round the window in focus.
+- Code is coloured as in the Ao themes, in the hues of the desktop's scheme, so
+  strings stay blue.
+- An Org TODO is green, but orange in the green themes, where the headings are
+  green.
 
 ** Your own changes
 

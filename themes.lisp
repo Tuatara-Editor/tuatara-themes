@@ -125,25 +125,27 @@ with its colour, and the roles of *FITTED-ROLES* moved where their contrast with
                                      (fit-contrast (hex role) (mapcar #'hex (cddr fit)) (second fit))
                                      (hex role))))))))
 
-(defmacro define-colour-theme (name doc &key colours roles italic-comments)
+(defmacro define-colour-theme (name doc &key colours roles faces italic-comments)
   "Define the theme NAME, described by DOC. COLOURS is the palette as its project
 publishes it, a list of (NAME \"#rrggbb\"), or a variable that holds one when
 the theme is compiled, for themes that share a palette. ROLES give each role
 Tuatara's faces take, (ROLE COLOUR) with the name of a colour, another role, or
 (mix A B AMOUNT), a colour AMOUNT of the way from A to B. The roles of ao-dark
 that are not given are made from those that are (*DEFAULT-ROLES*), and the
-syntax roles, syn-keyword and the rest, colour the syntax faces. ITALIC-COMMENTS
-is true for a theme whose comments are italic."
+syntax roles, syn-keyword and the rest, colour the syntax faces. FACES are
+settings, (FACE ATTRIBUTE VALUE ...), for faces that are to differ from those.
+ITALIC-COMMENTS is true for a theme whose comments are italic."
   `(define-theme ,name ,doc
      :faces-from ao-dark
      :palette ,(theme-palette-entries name (if (symbolp colours) (symbol-value colours) colours) roles)
      ,@(mapcar (lambda (face) (list (first face) :fg (second face))) *syntax-faces*)
      (:mode-line-inactive :fg mode-line-inactive-text)
-     ,@(when italic-comments '((:comment :italic t)))))
+     ,@(when italic-comments '((:comment :italic t)))
+     ,@faces))
 
 ;;; The themes
 
 (dolist (file '("catppuccin" "dracula" "nord" "one-dark" "solarized" "tokyo-night" "rose-pine" "everforest"
                 "kanagawa" "ayu" "commodore" "amiga" "atari" "sinclair" "ibm" "dec"
-                "acorn" "iroaseta"))
+                "acorn" "iroaseta" "mgem"))
   (load-package-file (format nil "~a.lisp" file)))

@@ -9,7 +9,9 @@ Each palette is read from the project's own repository at the commit named in
 the table. Every project in it publishes its palette under the MIT licence, and
 the notices are in the =NOTICE= file at the top of the package's repository.
 Iroaseta is by the author of this package. It is under this package's licence
-here. The colours of the old computers and terminals come from no repository
+here. So are the mgem themes, whose palettes are those of the author's desktop and
+are published nowhere else; the headings' shades were made for this package. The
+colours of the old computers and terminals come from no repository
 and have sections of their own below.
 
 | Theme       | Repository | Commit | Licence |

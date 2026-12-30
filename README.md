@@ -5,11 +5,11 @@ Read the manual:
 
 Popular colour themes for Tuatara, each a dark or light version of a palette you
 may know from other editors: Catppuccin, Dracula, Nord, One Dark, Solarized,
-Tokyo Night, Rose Pine, Everforest, Kanagawa, Ayu and Iroaseta, and the screens
-of old computers and terminals: the Commodore 64 and 128, the Amiga 500 and
-1200, the Atari ST, the ZX Spectrum, the IBM 3270, the DEC VT52 and RISC OS.
-Twenty-seven themes in all. One of the Tuatara project's packages, not part of
-the editor.
+Tokyo Night, Rose Pine, Everforest, Kanagawa, Ayu and Iroaseta, the green, clay,
+mono and night schemes of the mgem desktop, and the screens of old computers and
+terminals: the Commodore 64 and 128, the Amiga 500 and 1200, the Atari ST, the
+ZX Spectrum, the IBM 3270, the DEC VT52 and RISC OS. Thirty-five themes in all.
+One of the Tuatara project's packages, not part of the editor.
 
 Every theme colours the same faces as Tuatara's own `ao-dark`, and is checked
 for contrast. The manual lists the theme names, says what a theme covers and
@@ -95,10 +95,10 @@ internet".
 
 The colours of each theme are those its project publishes, under the MIT
 licence; the notices are in [NOTICE](NOTICE) and the repositories and commits
-are in the manual. Iroaseta is by the author of this package. The colours of
-the old machines are worked out for this package from the machines themselves,
-the Commodore ones from the signal of the video chip, as Philip "Pepto"
-Timmermann measured it; the manual gives the sums.
+are in the manual. Iroaseta and the mgem themes are by the author of this
+package. The colours of the old machines are worked out for this package from
+the machines themselves, the Commodore ones from the signal of the video chip,
+as Philip "Pepto" Timmermann measured it; the manual gives the sums.
 
 ## Licence
 

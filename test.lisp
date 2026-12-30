@@ -18,13 +18,14 @@ outside the theme definitions.")
   '(catppuccin-mocha catppuccin-latte dracula nord one-dark solarized-dark solarized-light
     tokyo-night tokyo-night-light rose-pine rose-pine-dawn everforest-dark everforest-light kanagawa-wave
     ayu-dark ayu-mirage ayu-light commodore-64 commodore-128 amiga-500 amiga-1200 atari-st zx-spectrum
-    ibm-3270 dec-vt52 risc-os iroaseta)
+    ibm-3270 dec-vt52 risc-os iroaseta mgem-green-dark mgem-green-light mgem-clay-dark mgem-clay-light
+    mgem-mono-dark mgem-mono-light mgem-night-dark mgem-night-light)
   "Every theme the package defines, as the manual lists them.")
 
 (defparameter *theme-files*
   '("catppuccin" "dracula" "nord" "one-dark" "solarized" "tokyo-night" "rose-pine" "everforest" "kanagawa"
     "ayu" "commodore" "amiga" "atari" "sinclair" "ibm" "dec"
-    "acorn" "iroaseta")
+    "acorn" "iroaseta" "mgem")
   "The package's files that hold theme definitions, the only ones that may write colours.")
 
 (defparameter *low-comments*
@@ -203,6 +204,21 @@ the rest, a comment's the least *LOW-COMMENTS* allows for NAME."
       (true (stringp (third entry)))
       (true (< ratio 3) "~a: the comment is ~,2f, no need to list it" (first entry) ratio)
       (true (>= ratio (second entry))))))
+
+(define-test (themes mgem-on-the-ao-grounds)
+  ;; each mgem theme keeps the background of the Ao theme of its style, has the desktop's colour in the mode line,
+  ;; and an Org TODO in another colour than the headings
+  (loop for (name ao desk) in '((mgem-green-light ao-light "#4fc36b") (mgem-green-dark ao-dark "#1f4a2c")
+                                (mgem-clay-light ao-light "#d0714c") (mgem-clay-dark ao-dark "#5a2e1e")
+                                (mgem-mono-light ao-light "#b9bcc0") (mgem-mono-dark ao-dark "#303236")
+                                (mgem-night-light ao-light "#8fa5b3") (mgem-night-dark ao-dark "#23303a"))
+        for theme = (theme-of name)
+        do (is string= (role-hex (theme-of ao) 'ground) (role-hex theme 'ground))
+           (is string= desk (tuatara.display:face-attribute-in-theme :mode-line :bg name))
+           (dolist (heading '(heading-1 heading-2 heading-3))
+             (isnt string= (role-hex theme 'todo) (role-hex theme heading))
+             (true (>= (wcag-contrast (role-hex theme heading) (role-hex theme 'ground)) 4.5)
+                   "~a: ~a reads too faintly" name heading))))
 
 (define-test (themes colours-only-in-definitions)
   ;; no colour is written outside the theme files: no #rrggbb in themes.lisp, a theme's roles or this package's

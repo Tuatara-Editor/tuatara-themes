@@ -270,3 +270,10 @@ Iroaseta (github.com/helix-editor/helix, runtime/themes/iroaseta.toml)
 Iroaseta was made for Helix by the author of this package, who licenses
 its palette and syntax roles here under the package's own terms,
 GPL-3.0-or-later; see LICENSE.
+
+========================================================================
+mgem (the colour schemes of the author's desktop)
+========================================================================
+
+The mgem palettes are by the author of this package, who licenses them here
+under the package's own terms, GPL-3.0-or-later; see LICENSE.
